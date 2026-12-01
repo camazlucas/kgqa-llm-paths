@@ -2,3 +2,7 @@
 	path = external/TransferNet
 	url = https://github.com/camazlucas/TransferNet.git
 	branch = master
+[submodule "external/BeamQA"]
+	path = external/BeamQA
+	url = https://github.com/camazlucas/BeamQA.git
+	branch = main
