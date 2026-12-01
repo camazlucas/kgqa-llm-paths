@@ -1,0 +1,4 @@
+[submodule "external/TransferNet"]
+	path = external/TransferNet
+	url = https://github.com/camazlucas/TransferNet.git
+	branch = master
