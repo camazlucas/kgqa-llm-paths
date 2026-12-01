@@ -1,0 +1,15 @@
+model:
+  name_or_path: rmanluo/RoG
+  dtype: float16
+  device_map: auto
+tokenizer:
+  max_length: 4096
+  truncation: true
+generation:
+  max_new_tokens: 128
+  do_sample: false
+  temperature: 0.0
+prompt: rog              
+parser:
+  transfernet: json_lines_delims
+  beamqa: lines
